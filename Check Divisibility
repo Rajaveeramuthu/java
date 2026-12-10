@@ -1,0 +1,29 @@
+Given an integer n, check whether it is divisible by both 5 and 11.
+
+public class Main {
+    public static void main(String[] args) {
+
+        int n = 55;
+
+        // Write your logic here
+        if(n%5==0 &&n%11==0 ){
+            System.out.println("true");
+        }
+        else{
+            System.out.println("false");
+        }
+
+    }
+}
+
+Input: n = 55
+Output: true
+
+Input: n = 25
+Output: false
+
+Input: n = 110
+Output: true
+
+Input: n = 121
+Output: false
