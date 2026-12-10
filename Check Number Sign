@@ -1,0 +1,25 @@
+Problem: Check Number Sign
+
+Given an integer n, determine whether the number is positive, negative, or zero using a switch statement.
+
+import java.util.*;
+
+public class Main
+{
+	public static void main(String[] args) {
+	    int n=-10;
+	    switch(Integer.signum(n)){
+	        case 1:
+	            System.out.println("positive");
+	            break;
+	        case -1:
+	            System.out.println("Negative");
+	            break;
+	        default:
+	            System.out.println("Zero");
+	    }
+	}
+}
+
+output :
+positive
